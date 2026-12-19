@@ -45,7 +45,7 @@ The CSV file must contain these exact column names:
 | `Time_s` | Time in seconds | Numeric, strictly increasing |
 | `Acceleration_ms2` | Vibration acceleration | Numeric |
 
-A small illustrative example is provided at `sample-data/sample-vibration.csv`. It is synthetic and must not be presented as a measurement from a real motor.
+A small illustrative example is provided at [`sample-data/sample-vibration.csv`](sample-data/sample-vibration.csv). It is synthetic and must not be presented as a measurement from a real motor. The project methodology and validation considerations are described in [`docs/project-overview.md`](docs/project-overview.md).
 
 The application estimates the sampling frequency from the median time interval:
 
